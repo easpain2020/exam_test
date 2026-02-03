@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "77881002516",
+    "project_id": "englishtest-5538b",
+    "storage_bucket": "englishtest-5538b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:77881002516:android:8c82b5a9a2c6ebf286b501",
+        "android_client_info": {
+          "package_name": "com.example.examen_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBxVhYcz71svxiTV9WMaMjH_VNy5JbPPk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
